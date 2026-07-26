@@ -1,0 +1,121 @@
+timestamp,category,severity,target,message
+2026-07-26T13:20:23.590667,service_audit,high,Service 'Apple Mobile Device Service' (Apple Mobile Device Service),"Binary path outside trusted system directories: ""C:\Program Files\Common Files\Apple\Mobile Device Support\AppleMobileDeviceService.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'Bonjour Service' (Bonjour Service),"Binary path outside trusted system directories: ""C:\Program Files\Bonjour\mDNSResponder.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'ClickToRunSvc' (Microsoft Office Click-to-Run Service),"Binary path outside trusted system directories: ""C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe"" /service"
+2026-07-26T13:20:23.590667,service_audit,high,Service 'DFWSIDService' (Wondershare WSID help),Binary path outside trusted system directories: C:\ProgramData\Wondershare\wsServices\WsidService.exe
+2026-07-26T13:20:23.590667,service_audit,high,Service 'edgeupdate' (Microsoft Edge Update Service (edgeupdate)),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe"" /svc"
+2026-07-26T13:20:23.590667,service_audit,high,Service 'edgeupdatem' (Microsoft Edge Update Service (edgeupdatem)),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe"" /medsvc"
+2026-07-26T13:20:23.590667,service_audit,high,Service 'ElevationService' (Wondershare Driver Install Service help),Binary path outside trusted system directories: C:\ProgramData\Wondershare\wsServices\ElevationService.exe
+2026-07-26T13:20:23.590667,service_audit,high,Service 'FontCache3.0.0.0' (Windows Presentation Foundation Font Cache 3.0.0.0),Binary path outside trusted system directories: C:\WINDOWS\Microsoft.Net\Framework64\v3.0\WPF\PresentationFontCache.exe
+2026-07-26T13:20:23.590667,service_audit,high,Service 'GoogleChromeElevationService' (Google Chrome Elevation Service (GoogleChromeElevationService)),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Google\Chrome\Application\150.0.7871.182\elevation_service.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'MDCoreSvc' (Microsoft Defender Core Service),"Binary path outside trusted system directories: ""C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\MpDefenderCoreService.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'MicrosoftCopilotElevationService' (Microsoft Copilot Elevation Service (MicrosoftCopilotElevationService)),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Microsoft\Copilot\Application\150.0.4078.65\elevation_service.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'MicrosoftEdgeElevationService' (Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Microsoft\Edge\Application\150.0.4078.83\elevation_service.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'MozillaMaintenance' (Mozilla Maintenance Service),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Mozilla Maintenance Service\maintenanceservice.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'MySQL80' (MySQL80),"Binary path outside trusted system directories: ""C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe"" --defaults-file=""C:\ProgramData\MySQL\MySQL Server 8.0\my.ini"" MySQL80"
+2026-07-26T13:20:23.590667,service_audit,high,Service 'ose64' (Office 64 Source Engine),"Binary path outside trusted system directories: ""c:\Program Files\Common Files\Microsoft Shared\Source Engine\OSE.EXE"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'RtkAudioService' (Realtek Audio Service),"Binary path outside trusted system directories: ""C:\Program Files\Realtek\Audio\HDA\RtkAudioService64.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'RtkBtManServ' (Realtek Bluetooth Device Manager Service),Binary path outside trusted system directories: C:\WINDOWS\RtkBtManServ.exe
+2026-07-26T13:20:23.590667,service_audit,high,Service 'Sense' (Windows Defender Advanced Threat Protection Service),"Binary path outside trusted system directories: ""C:\Program Files\Windows Defender Advanced Threat Protection\MsSense.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'TrustedInstaller' (Windows Modules Installer),Binary path outside trusted system directories: C:\WINDOWS\servicing\TrustedInstaller.exe
+2026-07-26T13:20:23.590667,service_audit,high,Service 'uSHAREitSvc' (SHAREit Hotspot Service),"Binary path outside trusted system directories: ""C:\Program Files (x86)\SHAREit Technologies\SHAREit\SHAREit.Service.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'VMAuthdService' (VMware Authorization Service),"Binary path outside trusted system directories: ""C:\Program Files (x86)\VMware\VMware Workstation\vmware-authd.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'VMUSBArbService' (VMware USB Arbitration Service),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Common Files\VMware\USB\vmware-usbarbitrator64.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'wbengine' (Block Level Backup Engine Service),"Binary path outside trusted system directories: ""C:\WINDOWS\system32\wbengine.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'WdNisSvc' (Microsoft Defender Antivirus Network Inspection Service),"Binary path outside trusted system directories: ""C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\NisSrv.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'WinDefend' (Microsoft Defender Antivirus Service),"Binary path outside trusted system directories: ""C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\MsMpEng.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'WMPNetworkSvc' (Windows Media Player Network Sharing Service),"Binary path outside trusted system directories: ""C:\Program Files\Windows Media Player\wmpnetwk.exe"""
+2026-07-26T13:20:23.590667,service_audit,high,Service 'Wondershare InstallAssist' (Wondershare Install Assist Service),Binary path outside trusted system directories: C:\ProgramData\Wondershare\Service\InstallAssistService.exe
+2026-07-26T13:20:23.590667,service_audit,high,Service 'GoogleUpdaterInternalService152.0.7933.0' (Google Updater Internal Service (GoogleUpdaterInternalService152.0.7933.0)),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Google\GoogleUpdater\152.0.7933.0\updater.exe"" --system --windows-service --service=update-internal"
+2026-07-26T13:20:23.590667,service_audit,high,Service 'GoogleUpdaterService152.0.7933.0' (Google Updater Service (GoogleUpdaterService152.0.7933.0)),"Binary path outside trusted system directories: ""C:\Program Files (x86)\Google\GoogleUpdater\152.0.7933.0\updater.exe"" --system --windows-service --service=update"
+2026-07-26T13:20:23.590667,process_detection,high,PID 4332 (WsidService.exe),Executing from suspicious location: C:\ProgramData\Wondershare\wsServices\WsidService.exe
+2026-07-26T13:20:23.590667,process_detection,high,PID 9440 (MsMpEng.exe),Executing from suspicious location: C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\MsMpEng.exe
+2026-07-26T13:20:23.590667,process_detection,high,PID 10340 (MpDefenderCoreService.exe),Executing from suspicious location: C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\MpDefenderCoreService.exe
+2026-07-26T13:20:23.590667,process_detection,low,PID 92 (Registry),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 224 (HxTsr.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 356 (SearchApp.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 476 (claude.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 568 (conhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 1956 (atiesrxx.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2252 (MemCompression),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2368 (claude.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2412 (TouchpointAnalyticsClientService.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2444 (ETDTouch.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2612 (AppHelperCap.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2624 (SysInfoCap.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2632 (NetworkCap.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2640 (DiagsCap.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 2812 (msedgewebview2.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 3196 (vmware-tray.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 3340 (unsecapp.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 3428 (WmiPrvSE.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 3520 (atieclxx.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 3664 (KMPProcess.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 3684 (RtkAudioService64.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 3792 (wlanext.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 3796 (conhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4120 (RtkNGUI64.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4220 (AggregatorHost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4224 (AppleMobileDeviceService.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4232 (mDNSResponder.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4284 (ETDService.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4708 (KMPService.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4776 (vmware-authd.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4796 (vmnat.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4836 (RtkBtManServ.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4888 (vmnetdhcp.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 4928 (ETDCtrl.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 5004 (vmware-usbarbitrator64.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 5096 (mysqld.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 5444 (audiodg.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 5620 (RAVBg64.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 6700 (dllhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 6744 (RuntimeBroker.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7048 (mysqld.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7056 (conhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7232 (conhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7280 (claude.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7432 (RuntimeBroker.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7452 (OfficeClickToRun.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7460 (conhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7528 (ollama.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7872 (backgroundTaskHost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 7900 (SecurityHealthService.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 8416 (msedgewebview2.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 9208 (dllhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 9292 (claude.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 9460 (StartMenuExperienceHost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 9828 (ShellExperienceHost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 9852 (msedgewebview2.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 9864 (claude.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 9944 (msedgewebview2.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 10312 (SecurityHealthSystray.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 10316 (UserOOBEBroker.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 10540 (msedgewebview2.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 10556 (OneDrive.Sync.Service.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 11724 (TiWorker.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 11924 (SearchApp.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 12436 (MoUsoCoreWorker.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 12512 (OneDrive.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 12520 (conhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 13876 (ETDCtrlHelper.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 13956 (RuntimeBroker.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 14092 (CompatTelRunner.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 14188 (CompatTelRunner.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 14544 (msedgewebview2.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 14624 (claude.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 14688 (FileCoAuth.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 15144 (conhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 15208 (ollama app.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 15392 (ctfmon.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 15676 (TrustedInstaller.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 16128 (CompPkgSrv.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 16612 (RuntimeBroker.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 16708 (conhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 16772 (TextInputHost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 16852 (dllhost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 17080 (jusched.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 17216 (sihost.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 17380 (claude.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 18080 (claude.exe),Process not present on approved whitelist
+2026-07-26T13:20:23.590667,process_detection,low,PID 18328 (claude.exe),Process not present on approved whitelist

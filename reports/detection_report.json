@@ -1,0 +1,842 @@
+[
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'Apple Mobile Device Service' (Apple Mobile Device Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files\\Common Files\\Apple\\Mobile Device Support\\AppleMobileDeviceService.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'Bonjour Service' (Bonjour Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files\\Bonjour\\mDNSResponder.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'ClickToRunSvc' (Microsoft Office Click-to-Run Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe\" /service"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'DFWSIDService' (Wondershare WSID help)",
+    "message": "Binary path outside trusted system directories: C:\\ProgramData\\Wondershare\\wsServices\\WsidService.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'edgeupdate' (Microsoft Edge Update Service (edgeupdate))",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe\" /svc"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'edgeupdatem' (Microsoft Edge Update Service (edgeupdatem))",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe\" /medsvc"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'ElevationService' (Wondershare Driver Install Service help)",
+    "message": "Binary path outside trusted system directories: C:\\ProgramData\\Wondershare\\wsServices\\ElevationService.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'FontCache3.0.0.0' (Windows Presentation Foundation Font Cache 3.0.0.0)",
+    "message": "Binary path outside trusted system directories: C:\\WINDOWS\\Microsoft.Net\\Framework64\\v3.0\\WPF\\PresentationFontCache.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'GoogleChromeElevationService' (Google Chrome Elevation Service (GoogleChromeElevationService))",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Google\\Chrome\\Application\\150.0.7871.182\\elevation_service.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'MDCoreSvc' (Microsoft Defender Core Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26060.3008-0\\MpDefenderCoreService.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'MicrosoftCopilotElevationService' (Microsoft Copilot Elevation Service (MicrosoftCopilotElevationService))",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Microsoft\\Copilot\\Application\\150.0.4078.65\\elevation_service.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'MicrosoftEdgeElevationService' (Microsoft Edge Elevation Service (MicrosoftEdgeElevationService))",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\150.0.4078.83\\elevation_service.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'MozillaMaintenance' (Mozilla Maintenance Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Mozilla Maintenance Service\\maintenanceservice.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'MySQL80' (MySQL80)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin\\mysqld.exe\" --defaults-file=\"C:\\ProgramData\\MySQL\\MySQL Server 8.0\\my.ini\" MySQL80"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'ose64' (Office 64 Source Engine)",
+    "message": "Binary path outside trusted system directories: \"c:\\Program Files\\Common Files\\Microsoft Shared\\Source Engine\\OSE.EXE\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'RtkAudioService' (Realtek Audio Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files\\Realtek\\Audio\\HDA\\RtkAudioService64.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'RtkBtManServ' (Realtek Bluetooth Device Manager Service)",
+    "message": "Binary path outside trusted system directories: C:\\WINDOWS\\RtkBtManServ.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'Sense' (Windows Defender Advanced Threat Protection Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files\\Windows Defender Advanced Threat Protection\\MsSense.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'TrustedInstaller' (Windows Modules Installer)",
+    "message": "Binary path outside trusted system directories: C:\\WINDOWS\\servicing\\TrustedInstaller.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'uSHAREitSvc' (SHAREit Hotspot Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\SHAREit Technologies\\SHAREit\\SHAREit.Service.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'VMAuthdService' (VMware Authorization Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\VMware\\VMware Workstation\\vmware-authd.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'VMUSBArbService' (VMware USB Arbitration Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Common Files\\VMware\\USB\\vmware-usbarbitrator64.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'wbengine' (Block Level Backup Engine Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\WINDOWS\\system32\\wbengine.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'WdNisSvc' (Microsoft Defender Antivirus Network Inspection Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26060.3008-0\\NisSrv.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'WinDefend' (Microsoft Defender Antivirus Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26060.3008-0\\MsMpEng.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'WMPNetworkSvc' (Windows Media Player Network Sharing Service)",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files\\Windows Media Player\\wmpnetwk.exe\""
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'Wondershare InstallAssist' (Wondershare Install Assist Service)",
+    "message": "Binary path outside trusted system directories: C:\\ProgramData\\Wondershare\\Service\\InstallAssistService.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'GoogleUpdaterInternalService152.0.7933.0' (Google Updater Internal Service (GoogleUpdaterInternalService152.0.7933.0))",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Google\\GoogleUpdater\\152.0.7933.0\\updater.exe\" --system --windows-service --service=update-internal"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "service_audit",
+    "severity": "high",
+    "target": "Service 'GoogleUpdaterService152.0.7933.0' (Google Updater Service (GoogleUpdaterService152.0.7933.0))",
+    "message": "Binary path outside trusted system directories: \"C:\\Program Files (x86)\\Google\\GoogleUpdater\\152.0.7933.0\\updater.exe\" --system --windows-service --service=update"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "high",
+    "target": "PID 4332 (WsidService.exe)",
+    "message": "Executing from suspicious location: C:\\ProgramData\\Wondershare\\wsServices\\WsidService.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "high",
+    "target": "PID 9440 (MsMpEng.exe)",
+    "message": "Executing from suspicious location: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26060.3008-0\\MsMpEng.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "high",
+    "target": "PID 10340 (MpDefenderCoreService.exe)",
+    "message": "Executing from suspicious location: C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26060.3008-0\\MpDefenderCoreService.exe"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 92 (Registry)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 224 (HxTsr.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 356 (SearchApp.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 476 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 568 (conhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 1956 (atiesrxx.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2252 (MemCompression)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2368 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2412 (TouchpointAnalyticsClientService.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2444 (ETDTouch.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2612 (AppHelperCap.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2624 (SysInfoCap.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2632 (NetworkCap.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2640 (DiagsCap.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 2812 (msedgewebview2.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 3196 (vmware-tray.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 3340 (unsecapp.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 3428 (WmiPrvSE.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 3520 (atieclxx.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 3664 (KMPProcess.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 3684 (RtkAudioService64.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 3792 (wlanext.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 3796 (conhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4120 (RtkNGUI64.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4220 (AggregatorHost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4224 (AppleMobileDeviceService.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4232 (mDNSResponder.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4284 (ETDService.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4708 (KMPService.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4776 (vmware-authd.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4796 (vmnat.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4836 (RtkBtManServ.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4888 (vmnetdhcp.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 4928 (ETDCtrl.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 5004 (vmware-usbarbitrator64.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 5096 (mysqld.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 5444 (audiodg.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 5620 (RAVBg64.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 6700 (dllhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 6744 (RuntimeBroker.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7048 (mysqld.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7056 (conhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7232 (conhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7280 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7432 (RuntimeBroker.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7452 (OfficeClickToRun.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7460 (conhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7528 (ollama.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7872 (backgroundTaskHost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 7900 (SecurityHealthService.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 8416 (msedgewebview2.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 9208 (dllhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 9292 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 9460 (StartMenuExperienceHost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 9828 (ShellExperienceHost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 9852 (msedgewebview2.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 9864 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 9944 (msedgewebview2.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 10312 (SecurityHealthSystray.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 10316 (UserOOBEBroker.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 10540 (msedgewebview2.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 10556 (OneDrive.Sync.Service.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 11724 (TiWorker.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 11924 (SearchApp.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 12436 (MoUsoCoreWorker.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 12512 (OneDrive.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 12520 (conhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 13876 (ETDCtrlHelper.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 13956 (RuntimeBroker.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 14092 (CompatTelRunner.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 14188 (CompatTelRunner.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 14544 (msedgewebview2.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 14624 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 14688 (FileCoAuth.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 15144 (conhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 15208 (ollama app.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 15392 (ctfmon.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 15676 (TrustedInstaller.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 16128 (CompPkgSrv.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 16612 (RuntimeBroker.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 16708 (conhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 16772 (TextInputHost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 16852 (dllhost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 17080 (jusched.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 17216 (sihost.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 17380 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 18080 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  },
+  {
+    "timestamp": "2026-07-26T13:20:23.590667",
+    "category": "process_detection",
+    "severity": "low",
+    "target": "PID 18328 (claude.exe)",
+    "message": "Process not present on approved whitelist"
+  }
+]

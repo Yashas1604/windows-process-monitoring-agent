@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Windows Service &amp; Process Monitoring Agent - Detection Report</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; background:#f8fafc;
+          color:#1e293b; margin:0; padding:32px; }
+  h1 { font-size:22px; margin-bottom:4px; }
+  .meta { color:#64748b; font-size:13px; margin-bottom:24px; }
+  table { width:100%; border-collapse:collapse; background:#fff; box-shadow:0 1px 3px
+           rgba(0,0,0,0.08); border-radius:8px; overflow:hidden; }
+  th { background:#1e293b; color:#fff; text-align:left; padding:10px 14px; font-size:13px; }
+  td { padding:10px 14px; border-bottom:1px solid #e2e8f0; font-size:13px; }
+  tr:last-child td { border-bottom:none; }
+  .summary { display:flex; gap:16px; margin-bottom:24px; }
+  .card { background:#fff; border-radius:8px; padding:14px 20px; box-shadow:0 1px 3px
+           rgba(0,0,0,0.08); }
+  .card .num { font-size:22px; font-weight:700; }
+  .card .lbl { font-size:12px; color:#64748b; }
+</style>
+</head>
+<body>
+  <h1>Windows Service &amp; Process Monitoring Agent</h1>
+  <div class="meta">Generated 2026-07-26T13:20:23.666687
+    | Processes scanned: 205
+    | Services scanned: 291
+  </div>
+  <div class="summary">
+    <div class="card"><div class="num">120</div><div class="lbl">Total Alerts</div></div>
+    <div class="card"><div class="num">0</div><div class="lbl">Critical</div></div>
+    <div class="card"><div class="num">32</div><div class="lbl">High</div></div>
+    <div class="card"><div class="num">88</div><div class="lbl">Low</div></div>
+  </div>
+  <table>
+    <tr><th>Timestamp</th><th>Category</th><th>Severity</th><th>Target</th><th>Message</th></tr>
+    
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'Apple Mobile Device Service' (Apple Mobile Device Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files\Common Files\Apple\Mobile Device Support\AppleMobileDeviceService.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'Bonjour Service' (Bonjour Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files\Bonjour\mDNSResponder.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'ClickToRunSvc' (Microsoft Office Click-to-Run Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe" /service</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'DFWSIDService' (Wondershare WSID help)</td>
+            <td>Binary path outside trusted system directories: C:\ProgramData\Wondershare\wsServices\WsidService.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'edgeupdate' (Microsoft Edge Update Service (edgeupdate))</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /svc</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'edgeupdatem' (Microsoft Edge Update Service (edgeupdatem))</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /medsvc</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'ElevationService' (Wondershare Driver Install Service help)</td>
+            <td>Binary path outside trusted system directories: C:\ProgramData\Wondershare\wsServices\ElevationService.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'FontCache3.0.0.0' (Windows Presentation Foundation Font Cache 3.0.0.0)</td>
+            <td>Binary path outside trusted system directories: C:\WINDOWS\Microsoft.Net\Framework64\v3.0\WPF\PresentationFontCache.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'GoogleChromeElevationService' (Google Chrome Elevation Service (GoogleChromeElevationService))</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Google\Chrome\Application\150.0.7871.182\elevation_service.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'MDCoreSvc' (Microsoft Defender Core Service)</td>
+            <td>Binary path outside trusted system directories: "C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\MpDefenderCoreService.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'MicrosoftCopilotElevationService' (Microsoft Copilot Elevation Service (MicrosoftCopilotElevationService))</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Microsoft\Copilot\Application\150.0.4078.65\elevation_service.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'MicrosoftEdgeElevationService' (Microsoft Edge Elevation Service (MicrosoftEdgeElevationService))</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Microsoft\Edge\Application\150.0.4078.83\elevation_service.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'MozillaMaintenance' (Mozilla Maintenance Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Mozilla Maintenance Service\maintenanceservice.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'MySQL80' (MySQL80)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe" --defaults-file="C:\ProgramData\MySQL\MySQL Server 8.0\my.ini" MySQL80</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'ose64' (Office 64 Source Engine)</td>
+            <td>Binary path outside trusted system directories: "c:\Program Files\Common Files\Microsoft Shared\Source Engine\OSE.EXE"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'RtkAudioService' (Realtek Audio Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files\Realtek\Audio\HDA\RtkAudioService64.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'RtkBtManServ' (Realtek Bluetooth Device Manager Service)</td>
+            <td>Binary path outside trusted system directories: C:\WINDOWS\RtkBtManServ.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'Sense' (Windows Defender Advanced Threat Protection Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files\Windows Defender Advanced Threat Protection\MsSense.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'TrustedInstaller' (Windows Modules Installer)</td>
+            <td>Binary path outside trusted system directories: C:\WINDOWS\servicing\TrustedInstaller.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'uSHAREitSvc' (SHAREit Hotspot Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\SHAREit Technologies\SHAREit\SHAREit.Service.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'VMAuthdService' (VMware Authorization Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\VMware\VMware Workstation\vmware-authd.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'VMUSBArbService' (VMware USB Arbitration Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Common Files\VMware\USB\vmware-usbarbitrator64.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'wbengine' (Block Level Backup Engine Service)</td>
+            <td>Binary path outside trusted system directories: "C:\WINDOWS\system32\wbengine.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'WdNisSvc' (Microsoft Defender Antivirus Network Inspection Service)</td>
+            <td>Binary path outside trusted system directories: "C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\NisSrv.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'WinDefend' (Microsoft Defender Antivirus Service)</td>
+            <td>Binary path outside trusted system directories: "C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\MsMpEng.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'WMPNetworkSvc' (Windows Media Player Network Sharing Service)</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files\Windows Media Player\wmpnetwk.exe"</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'Wondershare InstallAssist' (Wondershare Install Assist Service)</td>
+            <td>Binary path outside trusted system directories: C:\ProgramData\Wondershare\Service\InstallAssistService.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'GoogleUpdaterInternalService152.0.7933.0' (Google Updater Internal Service (GoogleUpdaterInternalService152.0.7933.0))</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Google\GoogleUpdater\152.0.7933.0\updater.exe" --system --windows-service --service=update-internal</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>service_audit</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>Service 'GoogleUpdaterService152.0.7933.0' (Google Updater Service (GoogleUpdaterService152.0.7933.0))</td>
+            <td>Binary path outside trusted system directories: "C:\Program Files (x86)\Google\GoogleUpdater\152.0.7933.0\updater.exe" --system --windows-service --service=update</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>PID 4332 (WsidService.exe)</td>
+            <td>Executing from suspicious location: C:\ProgramData\Wondershare\wsServices\WsidService.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>PID 9440 (MsMpEng.exe)</td>
+            <td>Executing from suspicious location: C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\MsMpEng.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#c2410c;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">high</span></td>
+            <td>PID 10340 (MpDefenderCoreService.exe)</td>
+            <td>Executing from suspicious location: C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26060.3008-0\MpDefenderCoreService.exe</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 92 (Registry)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 224 (HxTsr.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 356 (SearchApp.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 476 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 568 (conhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 1956 (atiesrxx.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2252 (MemCompression)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2368 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2412 (TouchpointAnalyticsClientService.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2444 (ETDTouch.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2612 (AppHelperCap.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2624 (SysInfoCap.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2632 (NetworkCap.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2640 (DiagsCap.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 2812 (msedgewebview2.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 3196 (vmware-tray.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 3340 (unsecapp.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 3428 (WmiPrvSE.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 3520 (atieclxx.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 3664 (KMPProcess.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 3684 (RtkAudioService64.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 3792 (wlanext.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 3796 (conhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4120 (RtkNGUI64.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4220 (AggregatorHost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4224 (AppleMobileDeviceService.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4232 (mDNSResponder.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4284 (ETDService.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4708 (KMPService.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4776 (vmware-authd.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4796 (vmnat.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4836 (RtkBtManServ.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4888 (vmnetdhcp.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 4928 (ETDCtrl.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 5004 (vmware-usbarbitrator64.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 5096 (mysqld.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 5444 (audiodg.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 5620 (RAVBg64.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 6700 (dllhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 6744 (RuntimeBroker.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7048 (mysqld.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7056 (conhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7232 (conhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7280 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7432 (RuntimeBroker.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7452 (OfficeClickToRun.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7460 (conhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7528 (ollama.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7872 (backgroundTaskHost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 7900 (SecurityHealthService.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 8416 (msedgewebview2.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 9208 (dllhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 9292 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 9460 (StartMenuExperienceHost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 9828 (ShellExperienceHost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 9852 (msedgewebview2.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 9864 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 9944 (msedgewebview2.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 10312 (SecurityHealthSystray.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 10316 (UserOOBEBroker.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 10540 (msedgewebview2.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 10556 (OneDrive.Sync.Service.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 11724 (TiWorker.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 11924 (SearchApp.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 12436 (MoUsoCoreWorker.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 12512 (OneDrive.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 12520 (conhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 13876 (ETDCtrlHelper.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 13956 (RuntimeBroker.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 14092 (CompatTelRunner.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 14188 (CompatTelRunner.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 14544 (msedgewebview2.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 14624 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 14688 (FileCoAuth.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 15144 (conhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 15208 (ollama app.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 15392 (ctfmon.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 15676 (TrustedInstaller.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 16128 (CompPkgSrv.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 16612 (RuntimeBroker.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 16708 (conhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 16772 (TextInputHost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 16852 (dllhost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 17080 (jusched.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 17216 (sihost.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 17380 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 18080 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+        <tr>
+            <td>2026-07-26T13:20:23.590667</td>
+            <td>process_detection</td>
+            <td><span style="color:#4b5563;font-weight:600;text-transform:uppercase;
+                 font-size:12px;">low</span></td>
+            <td>PID 18328 (claude.exe)</td>
+            <td>Process not present on approved whitelist</td>
+        </tr>
+  </table>
+</body>
+</html>
